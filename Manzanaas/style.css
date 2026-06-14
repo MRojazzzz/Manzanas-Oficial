@@ -1,0 +1,287 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: rgb(174, 214, 164);
+}
+
+h1{font-size: 3.5em;}
+h2{font-size: 2.7em;}
+h3{font-size: 2em;}
+p{font-size: 1.25em;}
+
+button{
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 15px;
+    border: 2px solid rgb(76, 107, 54);
+    box-shadow: 2px 2px 5px rgb(25, 65, 21);
+    color: rgb(209, 255, 209);
+    background-color: rgb(130, 177, 77);
+}
+
+button:hover{
+    background-color: rgb(151, 204, 90);
+}
+
+.container{
+    max-width: 1400px;
+    margin: auto;
+}
+
+.color-acento{color: rgb(52, 114, 54);}
+
+header{
+    background-color:rgb(157, 202, 106);
+}
+
+header .logo{
+    margin: 0px;
+    padding: 25px 30px;
+    font-weight: bold;
+    color: rgb(42, 94, 45);
+    font-size: 1.45em;
+}
+
+header .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+header nav{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+header a{
+    padding: 5px 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(42, 97, 47);
+}
+
+header a:hover{
+    color: rgb(187, 236, 171);
+}
+
+#banner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 90vh;
+    color: rgb(186, 238, 173);
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    )
+    , url("Fondo\ 2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#Inicio .container{
+    text-align: center;
+    padding: 150px 12px;
+}
+
+#Nosotros h2{
+    margin-top: 0;
+}
+
+#Nosotros{
+    background-color: rgb(42, 97, 47);
+    color: rgb(186, 238, 173);
+    padding: 100px 0px;
+    text-align: center;
+}
+
+#productos h2{
+    margin-top: 0;
+    font-size: 3em;
+}
+
+#productos .poster-jugos{
+    display: flex;
+}
+
+#productos{
+    text-align: center;
+    padding: 100px 0px;
+    color: rgb(186, 238, 173);
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    )
+    , url(Fondo\ 1.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+#productos .poster{
+    background-position: center center;
+    background-size: cover;
+    padding: 7px
+}
+
+table{
+    border: 1;
+    box-shadow: 2px 2px 40px rgb(0, 0, 0);
+    border: 5px solid rgb(54, 70, 50);
+    margin:  0 auto;
+    border-collapse: collapse;
+    width: 100%;
+    color: rgb(54, 70, 50);
+    background-color: rgb(112, 165, 112);
+}
+
+th{
+    padding: 10px;
+    border-bottom: 5px solid rgb(54, 70, 50);
+    background-color: rgb(54, 70, 50);
+    color: rgb(186, 238, 173);
+}
+
+td{
+    border-bottom: 5px solid rgb(54, 70, 50);
+}
+
+#mision .container{
+    text-align: center;
+    padding: 200px 12px
+}
+
+#contactos .container{
+    display: flex;
+    background-color: rgb(42, 97, 47);
+    color: rgb(186, 238, 173);
+    padding: 100px 0px;
+    text-align: center;
+}
+
+footer .container{
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+@media (min-width: 720px){
+
+    header{
+        position: fixed;
+        width: 100%;
+    }
+
+    header .container{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    header nav{
+        flex-direction: row;
+        padding-bottom: 0;
+        padding-right: 20px;
+    }
+}
+
+#Inicio .container{
+    display: flex;
+    justify-content: center;
+}
+
+#Inicio .texto{
+    padding: 0px 30px;
+    width: 50%;
+    max-width: 600px;
+    text-align: initial;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#Inicio .img-container{
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.0),
+        rgba(0,0,0,0.0)
+    )
+    , url("Manzanita\ saludo.png");
+    background-size: cover;
+    height: 600px;
+    width: 600px;
+}
+
+#Nosotros{
+    background-image: url("Manzanita\ libro.png");
+    background-repeat: no-repeat;
+    background-size: 800px 800px;
+    background-position: calc(100vw - 900px) 120px;
+}
+
+
+#Nosotros .texto-nosotros{
+    padding: 0px 30px;
+    width: 50%;
+    max-width: 600px;
+    text-align: initial;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#contactos .img-container{
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.0),
+        rgba(0,0,0,0.0)
+    )
+    , url("Manzanita\ dudoso.png");
+background-size: cover;
+    height: 700px;
+    width: 700px;
+}
+
+#contactos .texto-contactos{
+    padding: 0px 30px;
+    width: 50%;
+    max-width: 600px;
+    text-align: initial;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#mision {
+    background-image: url("Manzanita\ jugo.png");
+    background-repeat: no-repeat;
+    background-size: 700px 700px;
+    background-position: calc(100vw - 900px) 120px;
+}
+
+#mision .texto-mision{
+    padding: 0px 30px;
+    width: 50%;
+    max-width: 600px;
+    text-align: initial;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
